@@ -1,4 +1,4 @@
-:HL["/year27-app/_next/static/chunks/1-tepien36foh.css","style"]
+:HL["/year27-app/_next/static/chunks/1ps2a4ierlc9y.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"YWUxPstH8DJc-p9Tonghj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"fRbzTt07BmaSGnELx0yqe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
