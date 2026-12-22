@@ -1,0 +1,52 @@
+{
+  "name": "YEAR//27",
+  "short_name": "YEAR//27",
+  "description": "A personal operating system for one year.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "lang": "en",
+  "categories": [
+    "productivity",
+    "lifestyle",
+    "health"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "My week",
+      "url": "week"
+    },
+    {
+      "name": "Health",
+      "url": "health"
+    },
+    {
+      "name": "Gym",
+      "url": "gym"
+    },
+    {
+      "name": "Notes",
+      "url": "notes"
+    }
+  ]
+}
